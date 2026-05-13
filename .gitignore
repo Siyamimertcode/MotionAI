@@ -1,0 +1,16 @@
+/.history/
+/.vscode/
+/.venv/
+/.venv-1/
+/.venv-2/
+/venv/
+/venv311/
+**/bin/
+**/obj/
+**/__pycache__/
+*.log
+debug.txt
+debug_output.log
+*.backup
+*.pyc
+*.pyo
